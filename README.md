@@ -1,11 +1,11 @@
 <div align="center">
 
-# 👋 Hi, I'm Mostafa Radian
+# 👋 Hi, I'm Mostafa A. Radian
 
 ### 💻 Software Developer
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1800&pause=400&color=38BDF8&center=true&vCenter=true&width=600&lines=Flutter+%26+Dart+Engineer;Java+%2F+Spring+%2F+Hibernate;Machine+Learning+Enthusiast;Building+clean%2C+scalable+apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1800&pause=400&color=38BDF8&center=true&vCenter=true&width=600&lines=Flutter+%26+Dart+Developer;Self-hosting+on+Linux;Machine+Learning+Enthusiast;Building+clean%2C+scalable+apps" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,16 +21,16 @@
 
 ```yaml
 developer:
-  name: "Mostafa Radian"
+  name: "Mostafa Ahmed Radian"
   role: "Software Developer"
-  focus: ["Flutter & Dart", "Java / Spring Ecosystem", "Machine Learning"]
-  education: "B.Sc. Computer Science & Bioinformatics — Cairo University, 2022"
+  focus: ["Flutter & Dart", "Linux & Self-hosting", "Machine Learning"]
+  education: "B.Sc. Bioinformatics — Cairo University, 2022"
   philosophy: "Clean code. Great UX. Real-world impact."
 ```
 
 🎓 **Faculty of Computers and Artificial Intelligence, Cairo University** — Class of 2022
 
-I'm a **Software Developer** passionate about crafting polished, scalable applications — primarily with **Flutter & Dart** — while expanding deep into **Java backend development** with **Spring Boot, Hibernate, and PostgreSQL**. I also have hands-on experience in **machine learning** applied to real-world problems.
+I'm a **Software Developer** and programming educator who builds applications with **Flutter & Dart**, and I'm currently learning **Java backend development** with **Spring Boot and Hibernate**. I also have hands-on experience in **machine learning** applied to real-world problems.
 
 ---
 
@@ -38,8 +38,8 @@ I'm a **Software Developer** passionate about crafting polished, scalable applic
 
 | | |
 |---|---|
-| 📱 **Mobile Development** | Designing scalable, user-friendly **Flutter** applications with clean architecture and solid state management. |
-| ☕ **Backend Development** | Building robust backend systems with **Java, Spring Boot, Hibernate**, and **PostgreSQL**. |
+| 📱 **Mobile Development** | Building **Flutter** applications with clean architecture, REST APIs and solid state management. |
+| 🖥️ **Self-hosting** | Running my own **Linux** server, and proposed and supervised a self-hosted **DOMjudge** system used by about 200 students. |
 | 🧠 **Machine Learning & Research** | Applied **CNNs & SVMs** to early **colorectal cancer detection** from medical imaging. |
 | 🎓 **Tech Mentorship** | Teaching **Dart, Flutter, Python & ML** through a hands-on, project-driven approach. |
 
@@ -60,14 +60,8 @@ I'm a **Software Developer** passionate about crafting polished, scalable applic
 **Mobile**
 
 ![Flutter](https://img.shields.io/badge/Flutter-0d1117?style=for-the-badge&logo=flutter&logoColor=02569B)
-![Firebase](https://img.shields.io/badge/Firebase-0d1117?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-
-**Backend & Databases**
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-0d1117?style=for-the-badge&logo=springboot&logoColor=6DB33F)
-![Hibernate](https://img.shields.io/badge/Hibernate-0d1117?style=for-the-badge&logo=hibernate&logoColor=BCA255)
-![Maven](https://img.shields.io/badge/Maven-0d1117?style=for-the-badge&logo=apachemaven&logoColor=C71A36)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
+![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=for-the-badge&logo=sqlite&logoColor=4BA3E3)
 
 **AI & Data Science**
 
@@ -78,6 +72,8 @@ I'm a **Software Developer** passionate about crafting polished, scalable applic
 
 ![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Tailscale](https://img.shields.io/badge/Tailscale-0d1117?style=for-the-badge&logo=tailscale&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
 
 </div>
@@ -86,11 +82,10 @@ I'm a **Software Developer** passionate about crafting polished, scalable applic
 
 ## ✨ Highlights
 
-- 🏗️ Built and maintained multiple **production-ready Flutter applications**
-- ☕ Growing expertise in **Java, Spring Boot, Hibernate & PostgreSQL**
+- 🏗️ Built **Flutter applications**, on my own and with colleagues
+- ⚖️ Proposed and supervised a self-hosted **judging system** at my school
 - 🎓 Taught and mentored students in **Flutter, Dart, Python, and ML**
-- 🔬 Applied **machine learning** techniques to medical imaging problems
-- 🧩 Strong focus on **code quality, UX, and maintainability**
+- 🔬 Reached **93% detection accuracy** on colonoscopy images with ResNet-50
 
 ## 🎯 Currently Learning
 
@@ -109,30 +104,30 @@ I'm a **Software Developer** passionate about crafting polished, scalable applic
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>🛍️ <a href="https://github.com/MostafaRadian/Shop-app">Shop App</a></h3>
-Flutter e-commerce application with full API integration
+<h3>📰 <a href="https://github.com/MostafaRadian/News-App">News App</a></h3>
+News reader with search debouncing to make fewer API calls
 <br/><br/>
-<img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/-API-38BDF8?style=flat-square"/>
+<img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/-Cubit-38BDF8?style=flat-square"/>
 </td>
 <td width="50%" valign="top">
-<h3>📝 <a href="https://github.com/MostafaRadian/notes/tree/main">Notes App</a></h3>
-Clean, state-managed Flutter notes app
+<h3>🛒 <a href="https://github.com/Aya-Shawky96/E_Commerce_API_with-Token">E-Commerce API App</a></h3>
+Team shop app with token authentication. My work: saving the login token, fixing login errors, product and cart models and UI
 <br/><br/>
-<img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/-State%20Management-38BDF8?style=flat-square"/>
+<img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/-Dio-38BDF8?style=flat-square"/>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>✅ <a href="https://github.com/MostafaRadian/To_Do_list">To-Do List App</a></h3>
-Task management app powered by SQLite
+<h3>🎬 <a href="https://github.com/Aya-Shawky96/movies_booking">Movie Booking</a></h3>
+Team booking app. My work: reworked data models and the booking service, and simplified the booking and seat screens
 <br/><br/>
-<img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/-Provider-38BDF8?style=flat-square"/>
 </td>
 <td width="50%" valign="top">
-<h3>⚖️ <a href="https://github.com/MostafaRadian/BMI_Calculator_fluuter">BMI Calculator</a></h3>
-Interactive Flutter UI with responsive design
+<h3>📝 <a href="https://github.com/maro882/notesapp">Notes App</a></h3>
+Team notes app with token authentication. My work: token-based requests, form validation, a simpler UI and bug fixes
 <br/><br/>
-<img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/-UI%2FUX-38BDF8?style=flat-square"/>
+<img src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/-Dio-38BDF8?style=flat-square"/>
 </td>
 </tr>
 <tr>
